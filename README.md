@@ -41,7 +41,7 @@ README.md
 ### 1. Clonar o repositório
 
 ```bash
-git clone <url-do-repositorio>
+git clone <https://github.com/ViniDantas07/fastapi-crud-produtos-trab-back-end.git>
 ```
 
 ### 2. Executar containers
